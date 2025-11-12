@@ -40,7 +40,7 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="container-custom section-padding text-center relative z-10">
+      <div className="container-custom section-padding text-center relative z-10 pt-24 sm:pt-0">
         <div className="max-w-5xl mx-auto">
           {/* Badge */}
           <div className="inline-flex items-center bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-white mb-8 border border-white/30">
